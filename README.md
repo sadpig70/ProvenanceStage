@@ -1,4 +1,4 @@
-![ProvenanceStage](assets/ProvenanceStage_hero.png)
+![ProvenanceStage](assets/ProvenanceStage_hero.jpg)
 
 # ProvenanceStage
 
